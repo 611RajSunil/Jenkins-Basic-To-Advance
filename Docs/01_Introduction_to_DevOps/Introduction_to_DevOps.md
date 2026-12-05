@@ -5,7 +5,7 @@
 - [Introduction](#introduction)
 - [What Is DevOps?](#WhatIsDevOps?)
 
-
+---
 
 ## Introduction
 
@@ -20,8 +20,10 @@ In this lecture, we will:
 
 👉 By the end of this lecture, you’ll have a strong foundation to appreciate **why CI/CD exists** and how tools like Jenkins fit into the bigger picture.
 
+---
+
 ## What Is DevOps?
 
 It is a software development practice or mindset that promotes collaboration between development and operations. The aim of DevOps is to optimize the development cycle and ensure continuous delivery of high quality software reducing the time to market.
 
-![Alt text](images/devops_lc.png)
+![Alt text](/images/devops_lc.png)
