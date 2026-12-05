@@ -21,6 +21,7 @@
   - [OWASP DevSecOps Guidelines](#OWASP-DevSecOps-Guidelines)
   - [DevSecOps Architecture](#DevSecOps-Architecture)
  - [DevSecOps Tools](#DevSecOps-Tools)
+ - [Summary](#Summary)
  
 
 
@@ -253,6 +254,8 @@ It is an approach that combines application development, security, operations an
 |	• Secret scanning               |  • Security testing          | • Vulnerability scanning       |
 |	• Access control                |                              | • Compliance reporting         |
 
+---
+
 ## DevSecOps Tools
 
 DevSecOps tools assist in early identification of security vulnerabilities during development.
@@ -262,3 +265,11 @@ DevSecOps tools assist in early identification of security vulnerabilities durin
 👉 **OWASP ZAP (Zed Attack Proxy)** is a user-friendly, open-source DAST tool for web applications, offering manual and automated scanning to detect vulnerabilities like SQL injection and XSS.
 
 👉 **SonarQube** is an open-source tool for continuous code quality and security inspection, seamlessly integrated into CI/CD pipelines, supporting multiple languages with static code analysis and vulnerability detection
+
+---
+
+## Summary
+
+The aim of DevOps is to shrink the development cycle and ensure continuous delivery of high-quality software. Agile is an iterative development process that promotes continuous iteration of development. The aim of DevOps is to shrink the development cycle and ensure continuous delivery of high-quality software. Agile is an iterative development process that promotes continuous iteration of development.
+
+---
