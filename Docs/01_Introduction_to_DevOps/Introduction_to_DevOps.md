@@ -26,4 +26,4 @@ In this lecture, we will:
 
 It is a software development practice or mindset that promotes collaboration between development and operations. The aim of DevOps is to optimize the development cycle and ensure continuous delivery of high quality software reducing the time to market.
 
-![Alt text](./devops_lc.png)
+![Alt text](/Docs/images/devops_lc.png)
