@@ -10,7 +10,7 @@
 - [What Is Agile?](#WhatIsAgile?)
 - [DevOps vs Agile](#DevOpsvsAgile)
 - [DevOps with Agile](#DevOpswithAgile)
-- [DevOps: Architecture, Lifecycle, and Essential Tools](#DevOps:Architecture,Lifecycle,andEssentialTools)
+- [DevOps: Architecture, Lifecycle, and Essential Tools](#DevOpsArchitectureLifecycleandEssentialTools)
   - [DevOps Architecture](#DevOpsArchitecture)
   - [DevOps Lifecycle](#DevOpsLifecycle)
   - [DevOps Tools](#DevOpsTools)
@@ -75,11 +75,16 @@ It is a software development practice or mindset that promotes collaboration bet
 
 ## Adopting DevOps Model
 
-👉 Continuous integration --> Merging multiple code changes into a central repository to allow developers to improve software quality. 
+👉 Continuous integration --> Merging multiple code changes into a central repository to allow developers to improve software quality.
+
 👉 Continuous delivery --> Automating building, testing, and deployment of code for feature releases. 
+
 👉 Monitoring and logging --> Monitoring application performance and logs for proactive issue detection and resolution. 
+
 👉 Infrastructure as Code (IaC) --> Managing infrastructure using code to enable scalable and consistent deployments. 
+
 👉 Microservices --> Designing applications as small and independent services for flexibility, scalability, and isolated deployment. 
+
 👉 Communication and collaboration --> Fostering teamwork and communication between teams for efficient project delivery and alignment.
 
 ---
@@ -128,9 +133,13 @@ Below are the Relationship between Agile and DevOps
 The following architecture of DevOps depicts a flow of the execution for developing a software and managing large distributed applications efficiently:
 
 👉 *Continuous development* --> Involve continuously coding and building new features or updates for software applications
+
 👉 *Continuous testing* --> Automate testing of code changes to ensure quality and identify bugs early in the development process
+
 👉 *Continuous integration* --> Merge code changes into a shared repository and perform automated builds and tests to detect integration issues
+
 👉 *Continuous deployment* --> Deploy code changes automatically to testing or production environments after passing through the build and test stages
+
 👉 *Continuous monitoring* --> Monitor application performance and infrastructure in real time to detect issues, gather insights, and ensure system reliability and performance
 
 ### DevOps Lifecycle
@@ -138,11 +147,17 @@ The following architecture of DevOps depicts a flow of the execution for develop
 It is a collaborative and iterative process, focusing on delivering software that meets the specific needs of businesses and their users through regular feedback.
 
 **1. Plan** --> Define project goals, requirements, and timelines, and create a roadmap for development tasks
+
 **2. Code** --> Write and collaborate on code using version control systems for managing changes and revisions
+
 **3. Build** --> Compile, integrate, and automate the build process to create executable software artifacts
+
 **4. Test** --> Conduct automated and manual testing to validate software functionality, performance, and quality
+
 **5. Deploy** --> Automate deployment processes to smoothly transition software to target environments
+
 **6. Operate** --> Manage the software in production, handle incidents, and ensure system reliability and availability
+
 **7. Monitor** --> Monitor system performance, availability, and security continuously to ensure optimal functioning and identify areas for improvement
 
 ### DevOps Tools
