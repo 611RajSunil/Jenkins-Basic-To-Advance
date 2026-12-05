@@ -61,12 +61,12 @@ It is a software development practice or mindset that promotes collaboration bet
 
 ## Adopting DevOps Model
 
- 👉  **Continuous integration** --> Merging multiple code changes into a central repository to allow developers to improve software quality.
- 👉  **Continuous delivery** --> Automating building, testing, and deployment of code for feature releases.
- 👉  **Monitoring and logging** --> Monitoring application performance and logs for proactive issue detection and resolution.
- 👉  **Infrastructure as Code (IaC)** --> Managing infrastructure using code to enable scalable and consistent deployments.
- 👉  **Microservices** --> Designing applications as small and independent services for flexibility, scalability, and isolated deployment.
- 👉  **Communication and collaboration** --> Fostering teamwork and communication between teams for efficient project delivery and alignment.
+👉 Continuous integration --> Merging multiple code changes into a central repository to allow developers to improve software quality. 
+👉 Continuous delivery --> Automating building, testing, and deployment of code for feature releases. 
+👉 Monitoring and logging --> Monitoring application performance and logs for proactive issue detection and resolution. 
+👉 Infrastructure as Code (IaC) --> Managing infrastructure using code to enable scalable and consistent deployments. 
+👉 Microservices --> Designing applications as small and independent services for flexibility, scalability, and isolated deployment. 
+👉 Communication and collaboration --> Fostering teamwork and communication between teams for efficient project delivery and alignment.
 
 ---
 
